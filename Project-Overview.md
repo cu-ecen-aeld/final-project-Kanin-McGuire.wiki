@@ -15,7 +15,7 @@ Stretch goal:
 Incorporate inter-board communication capabilities to enable collaboration and data exchange between multiple Raspberry Pi units or other IoT devices within the network. This enhancement will enhance system flexibility and scalability, allowing for more extensive data collection and analysis across distributed sensor networks.
 # Block Diagram: </br>
 
-![block diagram](block_diagram.png)
+![Block Diagram](https://github.com/cu-ecen-aeld/final-project-Kanin-McGuire/issues/1#issue-2230110362)
 
 # Target Build System
 Buildroot
