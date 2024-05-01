@@ -2,7 +2,7 @@
 This page provide's an overview of Kanin McGuires contribution to the AESD Final Project</br>
 
 ## Video Outline</br>
-See <TODO: insert link to video>
+See [Video](https://drive.google.com/file/d/1EeTui6k-ycuFauToX5nkhWRkZqKwAfFy/view?usp=sharing)
 
 ## The video demonstrates:</br>
 The setup of aesdsocket to be compatable with fetching from a database and transmitting data back.</br>
