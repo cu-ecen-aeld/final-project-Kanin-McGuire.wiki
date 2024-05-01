@@ -53,3 +53,6 @@ Kanin McGuire - Buildroot and UI/Desktop Support</br>
 
 # Schedule Page
 [Schedule](https://github.com/users/thra6614/projects/3)
+
+# Final Project Demo Video Page
+[Kanin McGuire](https://github.com/cu-ecen-aeld/final-project-Kanin-McGuire/wiki/Kanin's-Final-Project-Video)
